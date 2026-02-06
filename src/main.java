@@ -4,25 +4,26 @@ public class main {
     public static void main(String[] args) {
         Scanner input = new Scanner(System.in);
 
-        System.out.print("lutfen sayi giriniz :");
+        int toplam = 0;
+        int sayi;
 
-        int sayi = input.nextInt();
-        int sayac =0;
-        double toplam = 0;
-        double sonuc;
+        while (true) {
+            System.out.print("deger giriniz : ");
+            sayi = input.nextInt();
 
-        for (int i = 0; i <= sayi; i++) {
-            if (i % 3 == 0 || i % 4 == 0) {
-                toplam += i;
-                sayac++;
+            if (sayi % 2 == 0 || sayi % 4 == 0) {
+                toplam += sayi;
+                System.out.println("Toplam: " + toplam);
+            } else {
+                break;
             }
         }
-            if (sayac != 0) {
-                sonuc = toplam / sayac;
-                System.out.println(sonuc);
-        }   else {
-                System.out.println("hata !");
-            }
+
+        System.out.println("Program bitti. Toplam = " + toplam);
+
+
+
+
 
 
     }
