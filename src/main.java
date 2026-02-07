@@ -4,24 +4,17 @@ public class main {
     public static void main(String[] args) {
         Scanner input = new Scanner(System.in);
 
-        int toplam = 0;
-        int sayi;
+        System.out.print("deger giriniz :");
+        int sayi = input.nextInt();
 
-        while (true) {
-            System.out.print("deger giriniz : ");
-            sayi = input.nextInt();
-
-            if (sayi % 2 == 0 || sayi % 4 == 0) {
-                toplam += sayi;
-                System.out.println("Toplam: " + toplam);
-            } else {
-                break;
-            }
+        System.out.println("4 un kuvvetleri: ");
+        for (int i = 1; i <= sayi; i*= 4) {
+            System.out.println(i);
         }
-
-        System.out.println("Program bitti. Toplam = " + toplam);
-
-
+        System.out.println("5 un kuvvetleri: ");
+        for (int i = 1; i <= sayi; i*= 5) {
+            System.out.println(i);
+        }
 
 
 
