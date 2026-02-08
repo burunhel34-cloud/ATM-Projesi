@@ -4,16 +4,28 @@ public class main {
     public static void main(String[] args) {
         Scanner input = new Scanner(System.in);
 
-        System.out.print("deger giriniz :");
-        int n = input.nextInt();
-        double toplam = 0;
+        int satir = 5;
 
-        for (double i = 1; i <= n; i++) {
-            toplam += 1/i;
+        for (int i = 1; i <= satir; i++) {
+
+            for (int bosluk = 1; bosluk <= satir - i; bosluk++) {
+                System.out.print(" ");
+            }
+            for (int yildiz = 1; yildiz <= (2 * i - 1); yildiz++) {
+                System.out.print("*");
+            }
+            System.out.println();
         }
-        System.out.println(toplam);
+        for (int i = satir - 1; i >= 1; i--) {
 
-
+            for (int bosluk = satir; bosluk > i; bosluk--) {
+                System.out.print(" ");
+            }
+            for (int yildiz = 1; yildiz <= (2 * i - 1); yildiz++) {
+                System.out.print("*");
+            }
+            System.out.println();
+        }
 
 
 
