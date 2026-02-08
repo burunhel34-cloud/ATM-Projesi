@@ -4,17 +4,14 @@ public class main {
     public static void main(String[] args) {
         Scanner input = new Scanner(System.in);
 
-        System.out.print("sayi giriniz :");
-        int sayi = input.nextInt();
-        int toplam = 0;
+        System.out.print("deger giriniz :");
+        int n = input.nextInt();
+        double toplam = 0;
 
-        while (sayi > 0) {
-            int basamak = sayi % 10;
-            toplam += basamak;
-            sayi /= 10;
+        for (double i = 1; i <= n; i++) {
+            toplam += 1/i;
         }
         System.out.println(toplam);
-
 
 
 
